@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": [
+        "src/main/java"
+    ],
+    "cSpell.words": [
+        "bukkit",
+        "DEATHMATCH",
+        "npucraft"
+    ],
+    "java.compile.nullAnalysis.mode": "automatic"
+}

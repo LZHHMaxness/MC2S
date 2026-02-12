@@ -1,0 +1,12 @@
+name: MC2S
+version: 1.0.0
+main: com.npucraft.mc2s.MC2SPlugin
+api-version: 1.21
+description: Minecraft to Shooter (MC2S) FPS Framework
+authors: [Maxness]
+
+commands:
+  buy:
+    description: Purchase weapons and equipment
+    usage: /buy <weapon>
+    aliases: [shop]

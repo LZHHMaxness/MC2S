@@ -1,0 +1,149 @@
+# weapon_balance.yml - 武器平衡参数配置
+# damage: 单发伤害值
+# recoilUpForce: 后坐力向上强度（越大后坐力越强）
+# recoilHorizontalSpread: 后坐力水平分散（左右摇晃）
+# bulletSpread: 弹道随机偏差（越大越不准）
+# fireRateMs: 开火间隔（毫秒，越小射速越快）
+# zoomScale: 缩放倍数（仅狙击枪使用，1.0=无缩放）
+
+# 手枪 (Pistols)
+glock17:
+  damage: 8.0
+  recoilUpForce: 0.3
+  recoilHorizontalSpread: 0.08
+  bulletSpread: 0.03
+  fireRateMs: 80
+  zoomScale: 1.0
+
+p250:
+  damage: 10.0
+  recoilUpForce: 0.35
+  recoilHorizontalSpread: 0.1
+  bulletSpread: 0.04
+  fireRateMs: 90
+  zoomScale: 1.0
+
+deagle:
+  damage: 22.0
+  recoilUpForce: 0.6
+  recoilHorizontalSpread: 0.15
+  bulletSpread: 0.05
+  fireRateMs: 120
+  zoomScale: 1.0
+
+# 步枪 (Rifles)
+m4a4:
+  damage: 15.0
+  recoilUpForce: 0.4
+  recoilHorizontalSpread: 0.12
+  bulletSpread: 0.02
+  fireRateMs: 100
+  zoomScale: 1.0
+
+ak47:
+  damage: 16.0
+  recoilUpForce: 0.5
+  recoilHorizontalSpread: 0.15
+  bulletSpread: 0.03
+  fireRateMs: 110
+  zoomScale: 1.0
+
+famas:
+  damage: 14.0
+  recoilUpForce: 0.38
+  recoilHorizontalSpread: 0.11
+  bulletSpread: 0.025
+  fireRateMs: 95
+  zoomScale: 1.0
+
+galil:
+  damage: 13.0
+  recoilUpForce: 0.35
+  recoilHorizontalSpread: 0.1
+  bulletSpread: 0.02
+  fireRateMs: 90
+  zoomScale: 1.0
+
+# 冲锋枪 (SMGs)
+mp9:
+  damage: 9.0
+  recoilUpForce: 0.25
+  recoilHorizontalSpread: 0.18
+  bulletSpread: 0.04
+  fireRateMs: 60
+  zoomScale: 1.0
+
+mac10:
+  damage: 8.5
+  recoilUpForce: 0.2
+  recoilHorizontalSpread: 0.2
+  bulletSpread: 0.05
+  fireRateMs: 55
+  zoomScale: 1.0
+
+ump45:
+  damage: 11.0
+  recoilUpForce: 0.3
+  recoilHorizontalSpread: 0.15
+  bulletSpread: 0.035
+  fireRateMs: 75
+  zoomScale: 1.0
+
+# 狙击枪 (Snipers)
+awp:
+  damage: 35.0
+  recoilUpForce: 0.8
+  recoilHorizontalSpread: 0.2
+  bulletSpread: 0.01
+  fireRateMs: 200
+  zoomScale: 3.0
+
+scout:
+  damage: 20.0
+  recoilUpForce: 0.6
+  recoilHorizontalSpread: 0.12
+  bulletSpread: 0.015
+  fireRateMs: 140
+  zoomScale: 2.0
+
+# 手雷/投掷物 (Grenades - 不使用伤害参数，由效果爆炸决定)
+hegrenade:
+  damage: 0.0
+  recoilUpForce: 0.0
+  recoilHorizontalSpread: 0.0
+  bulletSpread: 0.0
+  fireRateMs: 0
+  zoomScale: 1.0
+
+flashbang:
+  damage: 0.0
+  recoilUpForce: 0.0
+  recoilHorizontalSpread: 0.0
+  bulletSpread: 0.0
+  fireRateMs: 0
+  zoomScale: 1.0
+
+smoke:
+  damage: 0.0
+  recoilUpForce: 0.0
+  recoilHorizontalSpread: 0.0
+  bulletSpread: 0.0
+  fireRateMs: 0
+  zoomScale: 1.0
+
+# 防具 (Armor - 不适用射击参数)
+helmet:
+  damage: 0.0
+  recoilUpForce: 0.0
+  recoilHorizontalSpread: 0.0
+  bulletSpread: 0.0
+  fireRateMs: 0
+  zoomScale: 1.0
+
+armor:
+  damage: 0.0
+  recoilUpForce: 0.0
+  recoilHorizontalSpread: 0.0
+  bulletSpread: 0.0
+  fireRateMs: 0
+  zoomScale: 1.0

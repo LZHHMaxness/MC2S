@@ -1,0 +1,6 @@
+# weapons.yml - 默认武器配置（可由服务器管理员修改）
+# 目前仅设定一把手枪、步枪、冲锋枪、狙击枪
+pistol: "glock17"
+rifle: "m4a4"
+smg: "mp9"
+sniper: "awp"

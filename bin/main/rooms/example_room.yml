@@ -1,0 +1,110 @@
+# 示例房间配置: example_room.yml
+# 此文件会被插件在首次运行时复制到插件数据目录的 rooms/ 子目录（如果目标文件不存在）
+
+world: world
+
+lobby:
+  x: 0.5
+  y: 65
+  z: 0.5
+  yaw: 0
+  pitch: 0
+
+# CT 出生点（建议 5 个，用于 5v5）
+spawnCT:
+  - { x: 10.5, y: 65, z: 0.5, yaw: 0, pitch: 0 }
+  - { x: 10.5, y: 65, z: 2.5, yaw: 45, pitch: 0 }
+  - { x: 12.5, y: 65, z: 0.5, yaw: 90, pitch: 0 }
+  - { x: 12.5, y: 65, z: 2.5, yaw: 135, pitch: 0 }
+  - { x: 11.5, y: 65, z: 1.5, yaw: 90, pitch: 0 }
+
+# T 出生点（建议 5 个）
+spawnT:
+  - { x: -10.5, y: 65, z: 0.5, yaw: 180, pitch: 0 }
+  - { x: -10.5, y: 65, z: 2.5, yaw: 225, pitch: 0 }
+  - { x: -12.5, y: 65, z: 0.5, yaw: 270, pitch: 0 }
+  - { x: -12.5, y: 65, z: 2.5, yaw: 315, pitch: 0 }
+  - { x: -11.5, y: 65, z: 1.5, yaw: 270, pitch: 0 }
+
+mode: BOMB
+roundsPerSwap: 0
+roundDurationSeconds: 120
+intermissionSeconds: 15
+purchaseSeconds: 15
+
+autoStartEnabled: true
+autoStartThreshold: 5
+roundsToWinMatch: 9
+
+killReward: 300
+roundWinReward: 3200
+roundLossBonus: 1400
+bombPlantReward: 800
+bombExplodeReward: 3200
+bombDefuseReward: 400
+maxLossBonus: 3400
+consecutiveLossBonuses: [1400, 1900, 2400, 2900, 3400]
+
+# 资源包设置（可选）
+resourcepack:
+  force: true
+  url: "http://example.com/resourcepack.zip"
+  forcePumpkinTexture: true
+  pumpkinTexture: "custom_pumpkin.png"
+
+# 是否将房间内的重要消息作为全局公告（广播）。默认 false（仅房间内私信）。
+globalAnnouncements: false
+world: world_room1
+lobby:
+  x: 0
+  y: 64
+  z: 0
+  yaw: 0
+  pitch: 0
+spawnCT:
+  - x: 10
+    y: 64
+    z: 2
+    yaw: 0
+    pitch: 0
+  - x: 12
+    y: 64
+    z: 2
+  - x: 14
+    y: 64
+    z: 2
+  - x: 16
+    y: 64
+    z: 2
+  - x: 18
+    y: 64
+    z: 2
+spawnT:
+  - x: -10
+    y: 64
+    z: -2
+  - x: -12
+    y: 64
+    z: -2
+  - x: -14
+    y: 64
+    z: -2
+  - x: -16
+    y: 64
+    z: -2
+  - x: -18
+    y: 64
+    z: -2
+mode: BOMB
+roundsPerSwap: 3
+autoStartEnabled: true
+autoStartThreshold: 5
+roundsToWinMatch: 9
+killReward: 300
+roundWinReward: 3200
+roundLossBonus: 1400
+bombPlantReward: 800
+bombExplodeReward: 3200
+bombDefuseReward: 400
+maxLossBonus: 3400
+consecutiveLossBonuses: [1400, 1900, 2400, 2900, 3400]
