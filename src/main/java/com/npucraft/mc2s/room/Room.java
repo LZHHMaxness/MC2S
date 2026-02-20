@@ -19,7 +19,7 @@ public abstract class Room {
     protected RoomType type;
     protected World world;
     protected Location lobby;
-    protected GameStage stage;
+    public GameStage stage;
     protected List<Player> Players;
     protected List<Player> Spectators;
 
